@@ -28,6 +28,7 @@ module "ansible" {
       connection = {
         host        = "192.168.1.10"
         user        = "root"
+        host_key    = "ssh-ed25519 AAAA..."
         private_key = "<REDACTED>"
       }
     }

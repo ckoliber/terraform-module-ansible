@@ -5,7 +5,7 @@ variable "hosts" {
     connection = any
   }))
   default     = {}
-  sensitive   = false
+  sensitive   = true
   description = "Ansible Hosts"
 }
 
